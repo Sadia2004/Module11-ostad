@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Student Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+
+<body>
+    <div class="container">
+
+        <h1>Student Management System</h1>
+
+        <form id="studentForm">
+            <input type="text" id="name" name="name" placeholder="Student Name" required>
+            <input type="number" id="age" name="age" placeholder="Age" required>
+            <input type="text" id="grade" name="grade" placeholder="Grade" required>
+            <button type="submit" id="submitBtn">Save Student</button>
+            <button type="button" id="cancelEdit" style="display:none;">Cancel</button>
+        </form>
+
+        <div class="controls">
+            <input type="search" id="searchInput" placeholder="Search by name or grade">
+            <select id="sortSelect">
+                <option value="none">Sort: None</option>
+                <option value="name">Sort: Name</option>
+                <option value="age">Sort: Age</option>
+                <option value="grade">Sort: Grade</option>
+            </select>
+            <button id="exportBtn" type="button">Export CSV</button>
+            <button id="importBtn" type="button">Import CSV</button>
+            <input type="file" id="importFile" accept=".csv" style="display:none">
+            <button id="clearBtn" type="button">Clear All</button>
+        </div>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Name</th>
+                    <th>Age</th>
+                    <th>Grade</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+            <tbody id="studentList"></tbody>
+        </table>
+
+    </div>
+
+</body>
+</html>
+    <script src="script.js" defer></script>
+
+</body>
+
+</html>
